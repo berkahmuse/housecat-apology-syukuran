@@ -78,7 +78,9 @@
 
 ## Git
 
-- Entry commit: (diisi setelah commit — lihat "Status")
+- Entry commit: `b870cc0` — "Housecat apology entry for @syukuran — one unapologetic sentence"
+- SUBMISSION record commit: `HEAD` saat submit (file ini di-commit
+  terpisah setelah entry commit; program entry byte-identik di keduanya)
 - Git identity repo-local: "Berkah" <sukur.sukurjp@gmail.com>
 
 ## Status — BELUM SUBMIT (urusan parent/verifier)
